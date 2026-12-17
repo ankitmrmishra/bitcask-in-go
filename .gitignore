@@ -1,0 +1,22 @@
+# Binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+/demuxer-in-go
+
+# Test and coverage output
+*.test
+*.out
+coverage.txt
+
+# Environment and editor files
+.env
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
