@@ -1,4 +1,4 @@
-# demuxer-in-go
+# bitcask-in-go
 
 A Go project initialized with a clean, testable entry point.
 
